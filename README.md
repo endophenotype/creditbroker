@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: [creditbroker.vercel.app](creditbroker.vercel.app)
+**URL**: [https://creditbroker.vercel.app/](https://creditbroker.vercel.app/)
 
 CreditBroker is a reliable partner in the world of loans and mortgages
 
